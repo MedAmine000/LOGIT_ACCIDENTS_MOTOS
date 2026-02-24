@@ -1,0 +1,45 @@
+# ===== Environnement virtuel =====
+venv/
+env/
+.env/
+.venv/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ===== Données brutes (trop volumineuses pour Git) =====
+Statistiques/*.csv
+
+# ===== Outputs générés (reproductibles via scripts) =====
+outputs/*.pkl
+# outputs/*.csv
+# outputs/*.json
+
+# ===== Figures générées (reproductibles via scripts) =====
+# figures/*.png
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+*.ipynb
+
+# ===== Logs =====
+*.log
